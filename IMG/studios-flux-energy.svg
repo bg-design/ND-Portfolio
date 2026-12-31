@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="467" height="534" viewBox="0 0 467 534"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Flux logo</title>
+  <desc id="desc">Six colorful blades form the Flux Energy mark.</desc>
+
+  <defs>
+    <path id="blade-top" d="M246.5 10.5 315 55.7l-.7 46.1c-14.9 10.4-41.1 20.7-62.3 34.1-27.2 17.2-40.7 43.3-40.7 78.8v32.4c-34.5-14.9-54.3-38-54.3-67.2v-66.3c0-24.1 6.7-44.3 19.5-56.8Z"/>
+    <path id="blade-upper-right" d="M239.7 253v-35.7c0-30.2 12.8-54.9 38.1-71.3 22.9-14.9 49.1-20 73.8-19.3l23.8.4 50.8 29.2v69.6l-34.1 19.5-59.2-29.5c-17.1.1-31.7 4-46.2 12.6Z"/>
+    <path id="blade-lower-right" d="m262.3 265.2 29.7-16.6c20.8-11.7 46.4-6.5 71.2 8l34.4 20.1c23.1 13.5 35.7 38.7 35.7 67.2v44.9l-52.2 31.3-38.5-22.6v-58.7c-.1-24.5-12.2-43.6-32.7-55.7Z"/>
+    <path id="blade-bottom" d="M267.3 297.4c34.6 14.5 54.4 38.5 54.7 68l.8 51.3c.4 29-6.1 54.7-18.2 75.4l-62.8 26-67.8-36.3.9-45.7 49.5-20.2c27.4-11.2 43.5-34 44.7-64.7Z"/>
+    <path id="blade-lower-left" d="M239.8 286.1v36.2c0 30.9-12.8 55.3-38.3 72-23.4 15.3-49 26.8-73.9 31l-27.6 1.6-69.5-35.8.3-71.6 35.3-22.3 59.6 35.6c17 4.4 36.5 2.4 51.9-6.8Z"/>
+    <path id="blade-upper-left" d="m209.4 280.9-31.2 18.1c-20.7 12-45.5 7.7-70.8-7l-43.3-25.1c-23.9-13.8-36.5-37.2-36.5-65.3v-50.1l55.2-34.7 46.6 24.8v59.6c0 23.7 12.1 43 32.5 55.1Z"/>
+
+    <clipPath id="clip-top"><use xlink:href="#blade-top"/></clipPath>
+    <clipPath id="clip-upper-right"><use xlink:href="#blade-upper-right"/></clipPath>
+    <clipPath id="clip-lower-right"><use xlink:href="#blade-lower-right"/></clipPath>
+    <clipPath id="clip-bottom"><use xlink:href="#blade-bottom"/></clipPath>
+    <clipPath id="clip-lower-left"><use xlink:href="#blade-lower-left"/></clipPath>
+    <clipPath id="clip-upper-left"><use xlink:href="#blade-upper-left"/></clipPath>
+  </defs>
+
+  <!-- Each blade is a standalone editable group. All fills are opaque; the canvas remains transparent. -->
+  <g id="top-blade">
+    <use xlink:href="#blade-top" fill="#42AF6B"/>
+    <path d="M246 0H330V150H246Z" fill="#2B7A4D" clip-path="url(#clip-top)"/>
+  </g>
+
+  <g id="upper-right-blade">
+    <use xlink:href="#blade-upper-right" fill="#1BB1C6"/>
+    <path d="m426.2 156.3v69.6l-34.1 19.5-59.2-29.5Z" fill="#0B7881" clip-path="url(#clip-upper-right)"/>
+  </g>
+
+  <g id="lower-right-blade">
+    <use xlink:href="#blade-lower-right" fill="#1E72B8"/>
+    <path d="m342.5 333.8 90.8 55-52.2 31.3-38.5-22.6Z" fill="#203568" clip-path="url(#clip-lower-right)"/>
+  </g>
+
+  <g id="bottom-blade">
+    <use xlink:href="#blade-bottom" fill="#42AF6B"/>
+    <path d="M160 285h82v245h-82Z" fill="#2B7A4D" clip-path="url(#clip-bottom)"/>
+  </g>
+
+  <g id="lower-left-blade">
+    <use xlink:href="#blade-lower-left" fill="#1BB1C6"/>
+    <path d="m30.5 319.5 35.6-22.3 59.6 35.6-95.2 58.3Z" fill="#0B7881" clip-path="url(#clip-lower-left)"/>
+  </g>
+
+  <g id="upper-left-blade">
+    <use xlink:href="#blade-upper-left" fill="#1E72B8"/>
+    <path d="m27.6 151.5 55.2-34.7 46.6 24.8v69.6Z" fill="#203568" clip-path="url(#clip-upper-left)"/>
+  </g>
+</svg>

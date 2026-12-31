@@ -1117,7 +1117,7 @@
               <div class="theo-bio-content">
                 <h3>Theo Grandy</h3>
                 <p class="theo-title">Founder / Designer / Developer</p>
-                <p class="theo-bio">I’ve spent more than a decade designing websites and apps. At Nuanced Studios I get to put my ideas to the test, whether I’m tuning the controls of a browser game or helping a wind farm operator track a turbine outage. I bring what I learn back to every client project.</p>
+                <p class="theo-bio">I love creating seamless, magical user experiences and bringing clients’ ideas to life. I’ve spent more than a decade designing websites and apps. At Nuanced Studios I get to put my ideas to the test, whether I’m tuning the controls of a browser game or helping a wind farm operator track a turbine outage. I bring what I learn back to every client project.</p>
                 
                 <div class="theo-expertise">
                   <h4>What Theo brings to your project:</h4>
@@ -1672,9 +1672,9 @@
               <span class="case-index" aria-hidden="true">01</span>
               <p class="micro-label">Enterprise SaaS &middot; Product Design &middot; Full-Stack</p>
               <h3 class="case-name display-serif">Flux Energy</h3>
-              <p class="case-desc">An operating system for wind power operators &mdash; live turbine telemetry, work orders, and portfolio finance in a single pane of glass.</p>
+              <p class="case-desc">I redesigned search, navigation and alarm review so wind farm operators can investigate faults without losing their place.</p>
               <ul class="case-stats">
-                <li><strong>$1B+</strong><span>assets on platform</span></li>
+                <li><strong>3 panels</strong><span>one alarm workflow</span></li>
                 <li><strong>Wind ops</strong><span>enterprise platform</span></li>
               </ul>
               <a class="case-cta" href="flux-energy.html">View case study <span class="cta-arrow" aria-hidden="true">&rarr;</span></a>
@@ -2247,8 +2247,8 @@
     {
       title: "Flux Energy",
       image: "IMG/Flux-Energy-thumbnail.jpg",
-      description: "An integrated operations platform for wind energy companies, combining fleet management, royalty settlements, financial accounting, and wholesale market trading in a single workspace.",
-      link: "https://fluxenergy.app",
+      description: "How I redesigned search, navigation, in-app help and alarm review for wind farm teams.",
+      link: "flux-energy.html",
       category: ["Enterprise", "App"],
       date: "2026",
       projectType: "Web Application"
@@ -2533,7 +2533,7 @@
 
   // Helper function to get button text and attributes for projects
   function getProjectButton(project) {
-    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight"];
+    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight", "Flux Energy"];
     const isCaseStudy = caseStudyProjects.includes(project.title);
     return {
       text: isCaseStudy ? 'Case Study' : 'Visit Site',
@@ -2543,14 +2543,14 @@
 
   // Helper function to get button text only
   function getButtonText(project) {
-    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight"];
+    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight", "Flux Energy"];
     if (!project.link) return ''; // No button for projects without links
     return caseStudyProjects.includes(project.title) ? 'Case Study' : 'Visit Site';
   }
 
   // Helper function to get button attributes
   function getButtonAttributes(project) {
-    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight"];
+    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight", "Flux Energy"];
     if (!project.link) return ''; // No button for projects without links
     return caseStudyProjects.includes(project.title) ? '' : 'target="_blank" rel="noopener"';
   }
