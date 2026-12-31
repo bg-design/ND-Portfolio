@@ -7,7 +7,7 @@
     <title>Nuanced Design · Nuanced Studios</title>
     <meta
       name="description"
-      content="Explore seven independent products designed and built by Theo Grandy, from Fun Web Games and Flux Energy to a recipe book that does the kitchen math."
+      content="Explore five independent products designed and built by Theo Grandy, from Fun Web Games and Flux Energy to a recipe book that does the kitchen math."
     />
     <link rel="canonical" href="https://nuanceddesign.com/" />
     <link rel="icon" type="image/png" href="IMG/Icons/favicon-logo.png" />
@@ -16,7 +16,7 @@
     <meta property="og:url" content="https://nuanceddesign.com/" />
     <meta
       property="og:description"
-      content="Explore seven independent products designed and built by Theo Grandy, from Fun Web Games and Flux Energy to a recipe book that does the kitchen math."
+      content="Explore five independent products designed and built by Theo Grandy, from Fun Web Games and Flux Energy to a recipe book that does the kitchen math."
     />
     <meta
       property="og:image"
@@ -48,7 +48,8 @@
   </head>
   <body>
     <header>
-      <button class="brand" aria-label="Nuanced Design home" data-go="home">
+      <div class="identity">
+        <button class="brand" aria-label="Nuanced Design home" data-go="home">
         <svg viewBox="0 0 50 43" aria-hidden="true">
           <defs>
             <pattern
@@ -74,6 +75,8 @@
           <path stroke="#ffe647" stroke-width="4" d="M46 40h4" /></svg
         ><span>Nuanced Design<small>Nuanced Studios</small></span>
       </button>
+        <a class="version" href="versions.html#v4" aria-label="v4.0 — View the Nuanced Design timeline">v4.0</a>
+      </div>
       <nav aria-label="Portfolio">
         <button class="current" data-go="home">Nuanced Studios</button
         ><button data-go="client">Client work</button
@@ -247,94 +250,6 @@
             ><span class="title">The Market Dive</span
             ><span class="description"
               >The stories behind the movement of markets.</span
-            ><span class="view"
-              ><span class="plus"></span>View case study</span
-            ></span
-          >
-        </button>
-        <button
-          class="slice"
-          data-project="file-conversion-online"
-          aria-expanded="false"
-          aria-label="File Conversion Online"
-          aria-controls="story"
-        >
-          <span
-            class="art"
-            style="--image: var(--a); --x: 0.98%; --y: 99.02%; --focus: -47%"
-            ><span class="plate"></span></span
-          ><span class="label"
-            ><svg
-              class="emblem"
-              viewBox="0 0 48 48"
-              fill="currentColor"
-              aria-hidden="true"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M8 3h21l11 11v31H8zm19 3v11h11zM13 25h14v4l7-6-7-6v4H13zm22 5H21v-4l-7 6 7 6v-4h14z"
-              /></svg
-            ><span class="name">File Conversion Online</span></span
-          ><span class="reveal"
-            ><span class="kicker"
-              ><svg
-                class="emblem"
-                viewBox="0 0 48 48"
-                fill="currentColor"
-                aria-hidden="true"
-              >
-                <path
-                  fill-rule="evenodd"
-                  d="M8 3h21l11 11v31H8zm19 3v11h11zM13 25h14v4l7-6-7-6v4H13zm22 5H21v-4l-7 6 7 6v-4h14z"
-                /></svg
-              >File tools</span
-            ><span class="title">File Conversion Online</span
-            ><span class="description"
-              >A direct path from one file format to another.</span
-            ><span class="view"
-              ><span class="plus"></span>View case study</span
-            ></span
-          >
-        </button>
-        <button
-          class="slice"
-          data-project="log-progress"
-          aria-expanded="false"
-          aria-label="Log Progress"
-          aria-controls="story"
-        >
-          <span
-            class="art"
-            style="--image: var(--f); --x: 99.02%; --y: 0.98%; --focus: -44%"
-            ><span class="plate"></span></span
-          ><span class="label"
-            ><svg
-              class="emblem"
-              viewBox="0 0 48 48"
-              fill="currentColor"
-              aria-hidden="true"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M14 27Q15 10 42 4Q40 30 21 34zm10-9a4.5 4.5 0 1 0 9 0 4.5 4.5 0 1 0-9 0M14 18L5 21 1 29l10-2zm15 16-2 9-9 4 3-10zM12 30Q5 34 4 44q11-2 14-8z"
-              /></svg
-            ><span class="name">Log Progress</span></span
-          ><span class="reveal"
-            ><span class="kicker"
-              ><svg
-                class="emblem"
-                viewBox="0 0 48 48"
-                fill="currentColor"
-                aria-hidden="true"
-              >
-                <path
-                  fill-rule="evenodd"
-                  d="M14 27Q15 10 42 4Q40 30 21 34zm10-9a4.5 4.5 0 1 0 9 0 4.5 4.5 0 1 0-9 0M14 18L5 21 1 29l10-2zm15 16-2 9-9 4 3-10zM12 30Q5 34 4 44q11-2 14-8z"
-                /></svg
-              >Data visualization</span
-            ><span class="title">Log Progress</span
-            ><span class="description"
-              >A longer view of technological change.</span
             ><span class="view"
               ><span class="plus"></span>View case study</span
             ></span
@@ -532,69 +447,6 @@
         </div>
       </section></template
     >
-    <template id="case-file-conversion-online">
-      <section class="copy">
-        <div class="bar">
-          <span>Nuanced Studios &nbsp; / &nbsp; Case study</span
-          ><button class="close" aria-label="Close" data-go="close"></button>
-        </div>
-        <h2>Start with the file.</h2>
-        <p>
-          Someone turning a photo into a PDF already knows what they want to
-          leave with. A long list of formats gives them another problem to
-          solve.
-        </p>
-        <h3>Make each conversion a destination.</h3>
-        <p>
-          I gave common tasks their own entry points. Choose JPG to PDF, drop in
-          the photos and review the output. People with a less familiar format
-          can start with the general converter and choose an output after adding
-          the file.
-        </p>
-        <div class="actions">
-          <a
-            class="action"
-            href="https://www.fileconversiononline.com/"
-            target="_blank"
-            rel="noopener"
-            >Visit fileconversiononline.com</a
-          >
-
-          <button class="link" data-go="home">All projects</button>
-        </div>
-      </section></template
-    >
-    <template id="case-log-progress">
-      <section class="copy">
-        <div class="bar">
-          <span>Nuanced Studios &nbsp; / &nbsp; Case study</span
-          ><button class="close" aria-label="Close" data-go="close"></button>
-        </div>
-        <h2>A century on one chart.</h2>
-        <p>
-          Plot the cost of computing across a century and the most recent
-          decades can look almost flat. The values have changed by so many
-          orders of magnitude that a straight scale hides the detail.
-        </p>
-        <h3>Keep the data, change the scale.</h3>
-        <p>
-          I put a linear and logarithmic scale switch on the chart. Readers can
-          compare absolute changes with rates of change, then use the timeline
-          to see which breakthroughs arrived along the way.
-        </p>
-        <div class="actions">
-          <a
-            class="action"
-            href="https://www.log-progress.com/"
-            target="_blank"
-            rel="noopener"
-            >Visit log-progress.com</a
-          >
-
-          <button class="link" data-go="home">All projects</button>
-        </div>
-      </section></template
-    >
     <template id="case-spoon-and-scale">
       <section class="copy">
         <div class="bar">
@@ -656,22 +508,17 @@
     <template id="panel-about"
       ><div class="panel">
         <button class="close" aria-label="Close" data-go="close"></button>
-        <h2 id="dialogTitle" class="eyebrow">About Nuanced Studios</h2>
+        <h2 id="dialogTitle" class="eyebrow">Founder / Designer / Developer</h2>
         <img
           alt="Theo Grandy"
           src="IMG/Home-Portfolio/Theo-Grandy-professional-portrait-web-designer2.jpg"
         />
-        <h2>Hi, I’m Theo Grandy.</h2>
-        <p>
-          I run Nuanced Design, an independent design studio in Binghamton, New
-          York. Nuanced Studios is where I bring my own product ideas to life,
-          from browser games to software for wind farms.
-        </p>
-        <p>I also work with clients on websites, apps, branding and print.</p>
-        <a class="link" href="mailto:hello@nuanceddesign.com"
-          >hello@nuanceddesign.com</a
-        >
+        <h2>Hi, I’m Theo Grandy!</h2>
+        <p>I love the moment a rough sketch turns into something you can click, play or use. It’s why I started Nuanced Design, my independent studio in Binghamton, New York.</p>
+        <p>Through Nuanced Studios, I build my own products, from a browser arcade to software that helps run wind farms. I bring that same curiosity to your business. We’ll work together from the first sketch to launch, whether you need a brand that stands out on the shelf or a website that turns a curious visitor into a customer.</p>
+        <p>Got an idea you can’t stop thinking about? I’d love to hear it.</p>
         <div class="panel-links">
+          <button class="action" data-go="contact">Let’s talk</button>
           <a class="link" href="client-work.html#about">More about Theo</a
           ><a class="link" href="versions.html">Studio history</a>
         </div>
@@ -705,21 +552,23 @@
       ><div class="panel">
         <button class="close" aria-label="Close" data-go="close"></button>
         <h2 id="dialogTitle" class="eyebrow">Selected client work</h2>
-        <a class="client" href="rancho-bombero.html"
-          ><img alt="" src="IMG/rancho-bombero-thumbnail.jpg" /><span
-            >Rancho Bombero<small>E-commerce</small></span
-          ></a
-        ><a class="client" href="oneof.html"
-          ><img alt="" src="IMG/OneOf/OneOf-packaging.jpg" /><span
-            >OneOf<small>Packaging</small></span
-          ></a
-        ><a class="client" href="slingshot.html"
-          ><img alt="" src="IMG/Slingshot/sling-booth.jpg" /><span
-            >Slingshot Foods<small>Packaging and signage</small></span
-          ></a
-        >
+        <a class="client" href="rancho-bombero.html">
+          <img alt="" src="IMG/rancho-bombero-thumbnail.jpg"><span>Rancho Bombero<small>Brand identity and Shopify store</small></span>
+        </a>
+        <a class="client" href="https://hiddenlakeresortpa.com/" target="_blank" rel="noopener">
+          <img alt="" src="IMG/hidden-lake-resort-thumbnail.jpg"><span>Hidden Lake Resort<small>Resort website and online booking</small></span>
+        </a>
+        <a class="client" href="slingshot.html">
+          <img alt="" src="IMG/Slingshot/sling-booth.jpg"><span>Slingshot<small>Packaging and trade show signage</small></span>
+        </a>
+        <a class="client" href="https://originmaterials.com/" target="_blank" rel="noopener">
+          <img alt="" src="IMG/origin-materials-thumbnail.jpg"><span>Origin<small>Corporate website for Origin Materials</small></span>
+        </a>
+        <a class="client" href="https://trendgraphix.com/" target="_blank" rel="noopener">
+          <img alt="" src="IMG/trendgraphix-thumbnail.jpg"><span>Trend Graphix<small>Marketing website design and development</small></span>
+        </a>
         <div class="panel-links">
-          <a class="link" href="client-work.html#archive">Full archive</a
+          <a class="action" href="client-work.html#archive">View all</a
           ><a class="link" href="client-work.html#process">Process</a
           ><a class="link" href="client-work.html#pricing">Pricing</a>
         </div>
@@ -731,8 +580,6 @@
         <a href="https://funweb.games/">Fun Web Games</a>
         <a href="https://fluxenergy.app/">Flux Energy</a>
         <a href="https://themarketdive.com/">The Market Dive</a>
-        <a href="https://fileconversiononline.com/">File Conversion Online</a>
-        <a href="https://log-progress.com/">Log Progress</a>
         <p>Spoon &amp; Scale · In progress</p>
         <p>Rally Point · In progress</p>
         <a href="client-work.html#archive">Client archive</a

@@ -333,7 +333,7 @@
       </div>
       <div class="footer-bottom">
         <p class="footer-copyright">&copy; 2011&ndash;2026 Nuanced Design<br>Binghamton, NY<br>Proudly made with love in the USA 🇺🇸</p>
-        <a class="footer-version" href="versions.html" title="View site version history">v3.0</a>
+        <a class="footer-version" href="versions.html#v4" title="View site version history">v4.0</a>
       </div>
       <div class="footer-legal">
         <a href="privacy-policy.html">Privacy Policy</a>
@@ -1098,12 +1098,10 @@
             <div class="story-container">
               <div class="story-content">
                 <div class="story-text">
-                  <p class="story-intro">I'm Theo, and I believe that great design should feel delightful and intuitive.</p>
-
-                  <p>I realized that many of my favorite local spots—cafés, shops, and creative businesses—had websites that felt amateur, unfinished, unwelcoming, or sometimes just didn't work at all. This was especially true for brands that depend, at least in part, on e-commerce. I saw great businesses missing out on opportunities simply because their digital presence didn't reflect the care and quality they put into everything else.</p>
-                  <p>I wanted to create digital experiences that actually connect with people—the kind that make you feel like you're talking to a real person, not a faceless company.</p>
-                  <p>I started Nuanced Design with a simple idea: what if I treated every project like I was helping a friend and treat their business as if it were my own? What if I became your best customer—so I could tell you what your market actually needs, rather than just trying to sell you a service?</p>
-                  <p>That's my philosophy. I care about your project like it's my own, and I'm not afraid to be honest about what works and what doesn't, and offer honest guidance—whether you need me cheering from the sidelines or stepping in to take the lead.</p>
+                  <p class="story-intro">Hi, I’m Theo! I design and build the things that get people excited about your business.</p>
+                  <p>Some of my favorite places in town are the ones where you can tell the owner has thought about every little detail. I started Nuanced Design because I wanted their websites to feel just as inviting as walking through the front door.</p>
+                  <p>I like to start by getting to know your customers. What would make a family picture themselves spending a weekend at your resort? What would make someone pick up your product on a crowded shelf? Those questions shape everything from the first line of copy to the last step of checkout.</p>
+                  <p>When you work with me, you get the designer and the developer in one person. Bring me a sketch, an ambitious wish list or a problem you’ve been wrestling with. <a href="mailto:hello@nuanceddesign.com">Let’s make something you’re proud to show off!</a></p>
                 </div>
                 </div>
               </div>
@@ -1118,8 +1116,8 @@
               </div>
               <div class="theo-bio-content">
                 <h3>Theo Grandy</h3>
-                <p class="theo-title">Founder & Lead Designer</p>
-                <p class="theo-bio">With over a decade of experience in web design and user experience, Theo brings a unique blend of technical expertise and creative vision to every project. He has an eye for simplicity but a love for UX extras that delight and engage people and give them warm feelings.</p>
+                <p class="theo-title">Founder / Designer / Developer</p>
+                <p class="theo-bio">I’ve spent more than a decade designing websites and apps. At Nuanced Studios I get to put my ideas to the test, whether I’m tuning the controls of a browser game or helping a wind farm operator track a turbine outage. I bring what I learn back to every client project.</p>
                 
                 <div class="theo-expertise">
                   <h4>What Theo brings to your project:</h4>
@@ -2258,10 +2256,20 @@
     {
       title: "Atlas Freight",
       image: "IMG/atlas-freight-thumbnail.svg",
+      link: "atlas-freight.html",
       description: "A platform built for owner-operator truckers to connect drivers to loadboards, manage freight, and secure funds through a patented arbitration engine.",
       category: ["Enterprise", "App"],
       date: "2026",
       projectType: "Web Application"
+    },
+    {
+      title: "Log Progress",
+      image: "IMG/studios-log-progress.jpg",
+      description: "An interactive timeline of technological breakthroughs with charts that let you compare progress on linear and logarithmic scales.",
+      link: "https://www.log-progress.com/",
+      category: "Interactive",
+      date: "2026",
+      projectType: "Data Visualization"
     },
     {
       title: "File Conversion Online",
@@ -2507,9 +2515,7 @@
     },
   ];
 
-  // v3: the three featured case studies live on the homepage, not in the Archive
-  const FEATURED_TITLES = ["Flux Energy", "Atlas Freight", "Rancho Bombero"];
-  const archiveProjects = portfolioProjects.filter(p => !FEATURED_TITLES.includes(p.title));
+  const archiveProjects = portfolioProjects;
 
   const portfolioCategories = [
     "Enterprise",
@@ -2523,11 +2529,11 @@
     "All"
   ];
 
-  const DEFAULT_PORTFOLIO_CATEGORY = "Enterprise";
+  const DEFAULT_PORTFOLIO_CATEGORY = "All";
 
   // Helper function to get button text and attributes for projects
   function getProjectButton(project) {
-    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods"];
+    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight"];
     const isCaseStudy = caseStudyProjects.includes(project.title);
     return {
       text: isCaseStudy ? 'Case Study' : 'Visit Site',
@@ -2537,14 +2543,14 @@
 
   // Helper function to get button text only
   function getButtonText(project) {
-    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods"];
+    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight"];
     if (!project.link) return ''; // No button for projects without links
     return caseStudyProjects.includes(project.title) ? 'Case Study' : 'Visit Site';
   }
 
   // Helper function to get button attributes
   function getButtonAttributes(project) {
-    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods"];
+    const caseStudyProjects = ["OneOf", "AWA Fit", "Slingshot Foods", "Atlas Freight"];
     if (!project.link) return ''; // No button for projects without links
     return caseStudyProjects.includes(project.title) ? '' : 'target="_blank" rel="noopener"';
   }
